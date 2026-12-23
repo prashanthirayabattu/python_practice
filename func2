@@ -1,0 +1,7 @@
+def cal_percentage(total_marks, total_subjects):
+    perc = total_marks/total_subjects
+    return perc
+m = int(input("Enter your total marks:"))
+ts = int(input("Enter your total subjects"))
+result =cal_percentage(m, ts)
+print("The percentage is :", result)
