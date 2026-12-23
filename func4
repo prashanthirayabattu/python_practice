@@ -1,0 +1,16 @@
+def welcome():
+    print("welcome to the App")
+welcome()
+
+def display_profile(name, branch, age):
+    print("Student Profile")
+    print("Name:", name)
+    print("Branch:", branch)
+    print("Age:", age)
+
+    return name, branch, age
+
+
+n = input("Enter your name: ")
+b = input("Enter your branch: ")
+a = int(input("Enter your age: "))
