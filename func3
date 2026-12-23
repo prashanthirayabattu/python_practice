@@ -1,0 +1,8 @@
+def calculate(python,java,c):
+    total_marks = python+java+c
+    print(total_marks)
+    return total_marks
+p =int(input("enter your marks of python"))
+j =int(input("enter your marks of java"))
+c =int(input("enter your marks of c"))
+calculate(p,j,c)
