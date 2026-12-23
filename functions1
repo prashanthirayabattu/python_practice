@@ -1,0 +1,8 @@
+def check_perc(perc):
+    if(perc>40):
+        print("Your are passed")
+    else:
+        print("your are failed")
+    return perc
+p = int(input("Enter your percentage:"))
+check_perc(p)
